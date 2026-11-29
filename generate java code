@@ -61,3 +61,13 @@ Le plugin **Jakarta JAX-WS** d'IntelliJ IDEA nécessite la version **Ultimate**.
 
 - **Package de destination** : remplacer `com.example.ws.generated` dans la balise `<extraarg>` qui suit `-p` par le package de votre projet (ex. `ma.ensa.tp.ws`).
 - **Fichier WSDL** : adapter le chemin `src/main/resources/wsdl/service.wsdl` au nom réel de votre fichier.
+
+### Utilisation
+
+1. Placer le WSDL (et les XSD importés) dans `src/main/resources/wsdl/`.
+2. Générer le code : `mvn generate-sources`
+3. Dans IntelliJ : clic droit sur le projet, puis **Maven → Reload project**.
+4. Si besoin, marquer `target/generated-sources/cxf` comme **Generated Sources Root**.
+
+> **Remarque :** CXF 4.x génère des classes `jakarta.*` et nécessite Java 17 ou supérieur. Pour du code `javax.*` (Java 8/11), utiliser CXF 3.6.x.
+

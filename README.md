@@ -2,6 +2,13 @@
 
 Dépôt créé pour les travaux pratiques des web services du module **Technologie XML et Web Services**.
 
+
+## Tp bank service
+<img src="images/conversion.png"/>
+<img src="images/getAccount.png"/>
+<img src="images/listAccounts.png"/>
+
+
 ### Utilisation
 
 1. Placer le WSDL (et les XSD importés) dans `src/main/resources/wsdl/`.

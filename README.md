@@ -4,9 +4,12 @@ Dépôt créé pour les travaux pratiques des web services du module **Technolog
 
 
 ## Tp bank service
+### les tests SoapUi
 <img src="images/conversion.png"/>
 <img src="images/getAccount.png"/>
 <img src="images/listAccounts.png"/>
+### les tests client java
+<img src="images/clientBank.png"/>
 
 
 ### Utilisation

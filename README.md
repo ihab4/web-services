@@ -10,3 +10,7 @@ Dépôt créé pour les travaux pratiques des web services du module **Technolog
 <img src="images/listAccounts.png"/>
 ### les tests client java
 <img src="images/clientBank.png"/>
+
+
+## ma question
+<img src="images/question1.png"/>
